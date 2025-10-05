@@ -1,0 +1,16 @@
+
+
+
+  Labelcom.user.mountsmb.py
+  ProgramArguments
+    
+    /opt/homebrew/bin/python3
+    /Users/user/bin/mount_smb.py
+  
+  RunAtLoad
+  KeepAliveNetworkState
+  StartInterval30
+  LimitLoadToSessionTypeAqua
+  StandardOutPath/Users/user/Library/Logs/mount_smb_python.log
+  StandardErrorPath/Users/user/Library/Logs/mount_smb_python.log
+
